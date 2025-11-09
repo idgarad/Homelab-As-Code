@@ -1,0 +1,41 @@
+# Required packages for homelab environment
+# One package per line, comments allowed
+
+# Core utilities
+git
+curl
+wget
+vim
+tmux
+
+# SSH and networking
+openssh-client
+ssh-import-id
+
+# Development tools
+build-essential
+python3
+python3-pip
+
+# Ansible requirements
+ansible
+sshpass
+
+# Docker (if managing containers)
+docker.io
+docker-compose
+
+# YAML processing
+yq
+
+# S3/Object storage tools
+s3cmd
+
+# Monitoring and diagnostics
+htop
+net-tools
+dnsutils
+traceroute
+
+# Text processing
+jq
